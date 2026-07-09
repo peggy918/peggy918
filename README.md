@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+我在電子書產業十餘年的行銷人員，近一年來自我進修，轉戰資訊領域
+
+
